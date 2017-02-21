@@ -1,1 +1,0 @@
-Design parent page for the Vent webserver

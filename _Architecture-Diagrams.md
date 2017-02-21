@@ -1,1 +1,0 @@
-TODO: Architecture diagrams
