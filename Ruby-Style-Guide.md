@@ -1,4 +1,4 @@
-##Ruby Style Guide
+## Ruby Style Guide
 ### Hash Params
 Method calls with hash params should always encapsulate the hash in parentheses.
 
