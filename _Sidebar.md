@@ -5,6 +5,6 @@ Design
 
 Process
 * [[Conventions]]
-** [[Ruby Style Guide]]
+    * [[Ruby Style Guide]]
 * [[Git-Workflow]]
 * [[Reviews]]
