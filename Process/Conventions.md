@@ -1,1 +1,1 @@
-TODO:
+Ruby conventions should follow the [[Ruby Style Guide]]
